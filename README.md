@@ -20,6 +20,6 @@ in the same `bin` directory, and `airs doctor` warns when another copy comes fir
 `PATH`.
 
 `Formula/airs-cli.rb` is rendered by `scripts/homebrew-formula.sh` in the airs-cli
-repository, `cdot/prisma-airs-cli` (mirrored to
+repository, `cdot.io/prisma-airs-cli` (<https://git.cdot.io/cdot.io/prisma-airs-cli>) (mirrored to
 <https://github.com/cdot65/prisma-airs-cli>; docs/RELEASING.md §6). Edit the template
 there, not the formula here.
