@@ -1,9 +1,9 @@
-# airs-cli 9.7.0, rendered by scripts/homebrew-formula.sh from packaging/homebrew/airs-cli.rb.in (https://git.cdot.io/cdot.io/prisma-airs-cli).
+# airs-cli 9.8.0, rendered by scripts/homebrew-formula.sh from packaging/homebrew/airs-cli.rb.in (https://git.cdot.io/cdot.io/prisma-airs-cli).
 class AirsCli < Formula
   desc "Native Rust CLI for Prisma AIRS"
   homepage "https://crates.io/crates/airs-cli"
-  url "https://crates.io/api/v1/crates/airs-cli/9.7.0/download"
-  sha256 "a09d1ef9c6d24f193df419a601563cf91aee7a20c88a7ef8251a58abbfd3da6f"
+  url "https://crates.io/api/v1/crates/airs-cli/9.8.0/download"
+  sha256 "28e025c03304302a1725b8751c549f65f09d4209b7e15f95a8efff217b8e1697"
   license "Apache-2.0"
 
   depends_on "rust" => :build
